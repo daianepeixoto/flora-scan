@@ -4,7 +4,10 @@ Aplicativo simples e coeso para identificar plantas pela câmera do celular (fol
 
 ## Download do APK (Android)
 
-Baixe a versão mais recente na aba **[Releases](../../releases)** (`FloraScan.apk`, ~290 KB, Android 7.0 a 15).
+- **[Baixar FloraScan.apk diretamente (290 KB)](https://github.com/daianepeixoto/flora-scan/raw/main/FloraScan.apk)**
+- Página do arquivo: [FloraScan.apk no GitHub](https://github.com/daianepeixoto/flora-scan/blob/main/FloraScan.apk)
+
+Compatível com Android 7.0 a 15.
 
 > Por ser um APK assinado com chave de debug local, o Android pedirá permissão para instalar aplicativos de fontes desconhecidas na primeira vez.
 
